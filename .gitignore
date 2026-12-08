@@ -1,0 +1,29 @@
+# IDE
+.vscode
+.idea
+
+# Build outputs
+build
+cmake-build-*
+target
+
+# Doc outputs
+/doc/html
+
+# Agents
+.agents/*
+!.agents/skills
+.codex
+.claude
+.zcode
+.firecrawl
+
+# Benchmarks
+perf.data
+perf.data.old
+
+# Bazel symlinks
+/third_party/distributed_point_functions/bazel-*
+
+# Python
+__pycache__

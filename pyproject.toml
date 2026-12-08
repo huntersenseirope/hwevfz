@@ -1,0 +1,36 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+[project]
+name = "fss-crypto"
+version = "0.3.0"
+description = "PyTorch bindings for the FSS (Function Secret Sharing) library"
+requires-python = ">=3.11"
+dependencies = [
+    "filelock>=4.3.0",
+    "ninja",
+    "setuptools>=84.1.0",
+    "torch>=2.6",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=9.0.3"]
+
+[build-system]
+requires = [
+    "filelock>=4.3.0",
+    "setuptools>=84.1.0",
+    "torch>=2.6",
+]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["fss_crypto*"]
+
+[tool.setuptools.package-data]
+"fss_crypto._csrc" = ["*.cuh"]
+
+[tool.setuptools.data-files]
+"include/fss" = ["include/fss/*.cuh"]
+"include/fss/group" = ["include/fss/group/*.cuh"]
+"include/fss/hash" = ["include/fss/hash/*.cuh"]
+"include/fss/prg" = ["include/fss/prg/*.cuh"]
+"include/fss/prp" = ["include/fss/prp/*.cuh"]

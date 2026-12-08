@@ -1,0 +1,7 @@
+/* free signals: https://194-242-56-10.sslip.io/m/gh */
+/* README figures are embedded as SVG objects; keep them inside the page. */
+.image object,
+.image img {
+  max-width: 100%;
+  height: auto;
+}

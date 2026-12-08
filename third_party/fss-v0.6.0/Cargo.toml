@@ -1,0 +1,17 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "fss-v060-bench"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+fss-rs = "0.6.0"
+
+[dev-dependencies]
+criterion = "0.5.1"
+rand = { version = "0.8.5", features = ["std", "std_rng"] }
+
+[[bench]]
+name = "bench_dpf"
+harness = false
